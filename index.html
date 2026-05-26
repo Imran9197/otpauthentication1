@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Secure OTP System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🔐 Advanced Secure OTP Authentication</h2>
+
+    <div class="otp-box">
+        <h3>Generated OTP</h3>
+        <div id="otpDisplay">------</div>
+        <div>Expires In: <span id="timer">30</span>s</div>
+        <div>Master Window Left: <span id="masterTimer">300</span>s</div>
+    </div>
+
+    <input type="text" id="otpInput" placeholder="Enter OTP">
+    <button onclick="verifyOTP()">Verify OTP</button>
+
+    <p id="lockStatus"></p>
+
+    <hr>
+
+    <h3>Session Status: <span id="sessionStatus">Not Logged In</span></h3>
+    <button onclick="logout()">Logout</button>
+
+    <hr>
+
+    <h3>Security Score: <span id="scoreDisplay">0</span></h3>
+    <h4>Status: <span id="scoreStatus">Safe</span></h4>
+
+    <hr>
+
+    <h3>Security Logs</h3>
+    <ul id="logList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
